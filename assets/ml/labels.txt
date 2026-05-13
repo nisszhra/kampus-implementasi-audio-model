@@ -1,0 +1,3 @@
+0 Background Noise
+1 ketuk pintu
+2 suara motor
